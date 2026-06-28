@@ -1,0 +1,33 @@
+{
+    "@id": "dtmi:sutd:Room;1",
+    "@type": "Interface",
+    "@context": "dtmi:dtdl:context;2",
+    "displayName": "Room",
+    "contents": [
+        {
+            "@type": "Property",
+            "name": "temperature",
+            "schema": "double"
+        },
+        {
+            "@type": "Property",
+            "name": "humidity",
+            "schema": "double"
+        },
+        {
+            "@type": "Property",
+            "name": "occupancy",
+            "schema": "integer"
+        },
+        {
+            "@type": "Property",
+            "name": "acStatus",
+            "schema": "boolean"
+        },
+        {
+            "@type": "Property",
+            "name": "lightStatus",
+            "schema": "boolean"
+        }
+    ]
+}
