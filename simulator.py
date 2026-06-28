@@ -3,6 +3,7 @@ import logging
 import random
 import time
 from pathlib import Path
+from datetime import datetime
 
 from azure.core.exceptions import ResourceNotFoundError
 
@@ -88,7 +89,9 @@ def run_simulator(interval: int = 60):
     LOGGER.info("Starting simulator (interval=%ss)", interval)
     try:
         while True:
+            now = datetime.now().isoformat(sep=" ", timespec="seconds")
             print("=" * 60)
+            print(f"[{now}] Running simulator iteration...")
             for room in ROOMS:
                 sensor = generate_sensor_data(room)
                 sensor = apply_rules(sensor)
