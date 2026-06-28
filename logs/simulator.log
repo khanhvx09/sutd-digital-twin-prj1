@@ -44,3 +44,9 @@
 2026-06-28 21:18:40,844 INFO Updated twin Meeting-Room: {'temperature': 25, 'humidity': 48, 'occupancy': 0, 'acStatus': False, 'lightStatus': False}
 2026-06-28 21:18:41,192 INFO Updated twin Office-Room: {'temperature': 22, 'humidity': 80, 'occupancy': 10, 'acStatus': False, 'lightStatus': True}
 2026-06-28 21:18:41,308 INFO Updated twin Server-Room: {'temperature': 20, 'humidity': 51, 'occupancy': 0, 'acStatus': False, 'lightStatus': False}
+2026-06-28 21:19:41,449 INFO Updated twin Meeting-Room: {'temperature': 26, 'humidity': 71, 'occupancy': 0, 'acStatus': False, 'lightStatus': False}
+2026-06-28 21:19:41,573 INFO Updated twin Office-Room: {'temperature': 31, 'humidity': 63, 'occupancy': 0, 'acStatus': True, 'lightStatus': False}
+2026-06-28 21:19:41,681 INFO Updated twin Server-Room: {'temperature': 26, 'humidity': 46, 'occupancy': 0, 'acStatus': False, 'lightStatus': False}
+2026-06-28 21:20:41,822 INFO Updated twin Meeting-Room: {'temperature': 27, 'humidity': 47, 'occupancy': 5, 'acStatus': False, 'lightStatus': True}
+2026-06-28 21:20:41,934 INFO Updated twin Office-Room: {'temperature': 27, 'humidity': 56, 'occupancy': 5, 'acStatus': False, 'lightStatus': True}
+2026-06-28 21:20:42,066 INFO Updated twin Server-Room: {'temperature': 28, 'humidity': 53, 'occupancy': 0, 'acStatus': True, 'lightStatus': False}
